@@ -1,0 +1,362 @@
+[
+  {
+    "id": "S1-babsonpark",
+    "number": 1,
+    "name": "Babson Park",
+    "displayName": "Station 1 - Babson Park",
+    "address": "714 N. Scenic Highway, Babson Park, FL 33827",
+    "battalion": 7
+  },
+  {
+    "id": "S2-medullai",
+    "number": 2,
+    "name": "Medulla I",
+    "displayName": "Station 2 - Medulla I",
+    "address": "2523 Ewell Road, Lakeland, FL 33813",
+    "battalion": 6
+  },
+  {
+    "id": "S3-lakehamilton",
+    "number": 3,
+    "name": "Lake Hamilton",
+    "displayName": "Station 3 - Lake Hamilton",
+    "address": "75 S Broadway Ave, Haines City, FL 33844",
+    "battalion": 5
+  },
+  {
+    "id": "S4-bradleyjunction",
+    "number": 4,
+    "name": "Bradley Junction",
+    "displayName": "Station 4 - Bradley Junction",
+    "address": "6949 Old Highway 37, Bradley, FL 33835",
+    "battalion": 6
+  },
+  {
+    "id": "S5-janphyl",
+    "number": 5,
+    "name": "Jan Phyl",
+    "displayName": "Station 5 - Jan Phyl",
+    "address": "333 American Spirit Road, Winter Haven, FL 33880",
+    "battalion": 4
+  },
+  {
+    "id": "S6-providence",
+    "number": 6,
+    "name": "Providence",
+    "displayName": "Station 6 - Providence",
+    "address": "8936 U.S. 98 N, Lakeland, FL 33809",
+    "battalion": 1
+  },
+  {
+    "id": "S7-polkcity",
+    "number": 7,
+    "name": "Polk City",
+    "displayName": "Station 7 - Polk City",
+    "address": "200 Commonwealth Blvd. SW, Polk City, FL 33868",
+    "battalion": 2
+  },
+  {
+    "id": "S8-willowoak",
+    "number": 8,
+    "name": "Willow Oak",
+    "displayName": "Station 8 - Willow Oak",
+    "address": "4210 Willis Road, Mulberry, FL 33860",
+    "battalion": 6
+  },
+  {
+    "id": "S9-bartowengine",
+    "number": 9,
+    "name": "Bartow - Engine",
+    "displayName": "Station 9 - Bartow - Engine",
+    "address": "2475 E. Clower St, Bartow, FL 33830",
+    "battalion": 6
+  },
+  {
+    "id": "S9-bartowrescue",
+    "number": 9,
+    "name": "Bartow - Rescue",
+    "displayName": "Station 9 - Bartow - Rescue",
+    "address": "1450 Pinehurst St., Bartow, FL 33830",
+    "battalion": 6
+  },
+  {
+    "id": "S10-fortmeade",
+    "number": 10,
+    "name": "Fort Meade",
+    "displayName": "Station 10 - Fort Meade",
+    "address": "1235 9th St NE, Fort Meade, FL 33841",
+    "battalion": 6
+  },
+  {
+    "id": "S11-westlakewales",
+    "number": 11,
+    "name": "West Lake Wales",
+    "displayName": "Station 11 - West Lake Wales",
+    "address": "2029 State Road 60, Lake Wales, FL 33859",
+    "battalion": 7
+  },
+  {
+    "id": "S12-frostproof",
+    "number": 12,
+    "name": "Frostproof",
+    "displayName": "Station 12 - Frostproof",
+    "address": "1385 Fort Meade Rd, Frostproof, FL 33843",
+    "battalion": 7
+  },
+  {
+    "id": "S13-sunair",
+    "number": 13,
+    "name": "Sun Air",
+    "displayName": "Station 13 - Sun Air",
+    "address": "2021 Watkins Road, Haines City, FL 33844",
+    "battalion": 5
+  },
+  {
+    "id": "S14-nalcrestengine",
+    "number": 14,
+    "name": "Nalcrest - Engine",
+    "displayName": "Station 14 - Nalcrest - Engine",
+    "address": "69101 Nalcrest Road, Nalcrest, FL 33856",
+    "battalion": 7
+  },
+  {
+    "id": "S14-nalcrestrescue",
+    "number": 14,
+    "name": "Nalcrest - Rescue",
+    "displayName": "Station 14 - Nalcrest - Rescue",
+    "address": "10399 Leisure Lane W., Lake Wales, FL 33898",
+    "battalion": 7
+  },
+  {
+    "id": "S15-mulberry",
+    "number": 15,
+    "name": "Mulberry",
+    "displayName": "Station 15 - Mulberry",
+    "address": "300 Kid Ellis Road, Mulberry FL 33860",
+    "battalion": 6
+  },
+  {
+    "id": "S16-auburndale",
+    "number": 16,
+    "name": "Auburndale",
+    "displayName": "Station 16 - Auburndale",
+    "address": "310 3rd Street, Auburndale, FL 33823",
+    "battalion": 4
+  },
+  {
+    "id": "S17-eaglelake",
+    "number": 17,
+    "name": "Eagle Lake",
+    "displayName": "Station 17 - Eagle Lake",
+    "address": "185 South 3rd. St., Eagle Lake, FL 33839",
+    "battalion": 4
+  },
+  {
+    "id": "S18-cypressgardens",
+    "number": 18,
+    "name": "Cypress Gardens",
+    "displayName": "Station 18 - Cypress Gardens",
+    "address": "2101 Register Road SE, Winter Haven, FL 33884",
+    "battalion": 4
+  },
+  {
+    "id": "S19-peacecreek",
+    "number": 19,
+    "name": "Peace Creek",
+    "displayName": "Station 19 - Peace Creek",
+    "address": "5361 Rifle Range Road, Bartow, FL 33830",
+    "battalion": 4
+  },
+  {
+    "id": "S20-loughman",
+    "number": 20,
+    "name": "Loughman",
+    "displayName": "Station 20 - Loughman",
+    "address": "4611 US 17 Davenport, Fl 33837",
+    "battalion": 2
+  },
+  {
+    "id": "S21-caloosalake",
+    "number": 21,
+    "name": "Caloosa Lake",
+    "displayName": "Station 21 - Caloosa Lake",
+    "address": "14684 U.S. 27, Lake Wales, FL 33853",
+    "battalion": 7
+  },
+  {
+    "id": "S22-gibsonia",
+    "number": 22,
+    "name": "Gibsonia",
+    "displayName": "Station 22 - Gibsonia",
+    "address": "5201 Cornell St., Lakeland, FL 33810",
+    "battalion": 1
+  },
+  {
+    "id": "S23-kathleen",
+    "number": 23,
+    "name": "Kathleen",
+    "displayName": "Station 23 - Kathleen",
+    "address": "6750 Kathleen Road, Lakeland, FL 33810",
+    "battalion": 1
+  },
+  {
+    "id": "S24-winstoncreek",
+    "number": 24,
+    "name": "Winston Creek",
+    "displayName": "Station 24 - Winston Creek",
+    "address": "1140 N. Galloway Road, Lakeland, FL 33810",
+    "battalion": 1
+  },
+  {
+    "id": "S25-mooreroad",
+    "number": 25,
+    "name": "Moore Road",
+    "displayName": "Station 25 - Moore Road",
+    "address": "8525 Moore Road, Lakeland, FL 33809",
+    "battalion": 1
+  },
+  {
+    "id": "S26-golfview",
+    "number": 26,
+    "name": "Golfview",
+    "displayName": "Station 26 - Golfview",
+    "address": "2902 State Road 60 E, Lake Wales, FL 33853",
+    "battalion": 7
+  },
+  {
+    "id": "S27-indianlakeestates",
+    "number": 27,
+    "name": "Indian Lake Estates",
+    "displayName": "Station 27 - Indian Lake Estates",
+    "address": "6221 Hogan Lane, Indian Lake Estates, FL 33855",
+    "battalion": 7
+  },
+  {
+    "id": "S28-highlandcity",
+    "number": 28,
+    "name": "Highland City",
+    "displayName": "Station 28 - Highland City",
+    "address": "4104 Clubhouse Road, Highland City, FL 33846",
+    "battalion": 3
+  },
+  {
+    "id": "S29-winterhaven",
+    "number": 29,
+    "name": "Winter Haven",
+    "displayName": "Station 29 - Winter Haven",
+    "address": "229 Avenue D, NW, Winter Haven, FL 33881",
+    "battalion": 4
+  },
+  {
+    "id": "S30-hainescity",
+    "number": 30,
+    "name": "Haines City",
+    "displayName": "Station 30 - Haines City",
+    "address": "901 Ledwith Ave., Haines City, FL 33844",
+    "battalion": 5
+  },
+  {
+    "id": "S31-southmckeel",
+    "number": 31,
+    "name": "South McKeel",
+    "displayName": "Station 31 - South McKeel",
+    "address": "1800 W. Parker St., Lakeland, FL 33815",
+    "battalion": 1
+  },
+  {
+    "id": "S32-eastlimestreet",
+    "number": 32,
+    "name": "East Lime Street",
+    "displayName": "Station 32 - East Lime Street",
+    "address": "1255 E. Lime St., Lakeland, FL 33801",
+    "battalion": 3
+  },
+  {
+    "id": "S33-northridge",
+    "number": 33,
+    "name": "Northridge",
+    "displayName": "Station 33 - Northridge",
+    "address": "6525 Ronald Reagan Parkway, Davenport, FL 33896",
+    "battalion": 2
+  },
+  {
+    "id": "S34-southfloridaave.",
+    "number": 34,
+    "name": "South Florida Ave.",
+    "displayName": "Station 34 - South Florida Ave.",
+    "address": "3822 S. Florida Ave., Lakeland, FL 33813",
+    "battalion": 3
+  },
+  {
+    "id": "S35-eatonpark",
+    "number": 35,
+    "name": "Eaton Park",
+    "displayName": "Station 35 - Eaton Park",
+    "address": "3409 Winter Lake Road, Lakeland, FL 33803",
+    "battalion": 3
+  },
+  {
+    "id": "S36-lakealfred",
+    "number": 36,
+    "name": "Lake Alfred",
+    "displayName": "Station 36 - Lake Alfred",
+    "address": "300 N. Seminole Ave, Lake Alfred, FL 33850",
+    "battalion": 2
+  },
+  {
+    "id": "S37-solivita",
+    "number": 37,
+    "name": "Solivita",
+    "displayName": "Station 37 - Solivita",
+    "address": "1201 Cypress Parkway, Poinciana, FL 34759",
+    "battalion": 5
+  },
+  {
+    "id": "S38-cottonwood",
+    "number": 38,
+    "name": "Cottonwood",
+    "displayName": "Station 38 - Cottonwood",
+    "address": "126 Cottonwood Drive, Davenport, FL 33837",
+    "battalion": 2
+  },
+  {
+    "id": "S39-saddlecreek",
+    "number": 39,
+    "name": "Saddle Creek",
+    "displayName": "Station 39 - Saddle Creek",
+    "address": "3325 E. Main St., Lakeland, FL 33801",
+    "battalion": 3
+  },
+  {
+    "id": "S42-fourcorners",
+    "number": 42,
+    "name": "Four Corners",
+    "displayName": "Station 42 - Four Corners",
+    "address": "50945 U.S. 27, Davenport, FL 33837",
+    "battalion": 2
+  },
+  {
+    "id": "S44-masterpiece",
+    "number": 44,
+    "name": "Masterpiece",
+    "displayName": "Station 44 - Masterpiece",
+    "address": "1695 Masterpiece Road, Lake Wales, FL 33898",
+    "battalion": 5
+  },
+  {
+    "id": "S45-dundee",
+    "number": 45,
+    "name": "Dundee",
+    "displayName": "Station 45 - Dundee",
+    "address": "118 Merrill Ave, Dundee, FL 33838",
+    "battalion": 5
+  },
+  {
+    "id": "S46-lakemarioncreek",
+    "number": 46,
+    "name": "Lake Marion Creek",
+    "displayName": "Station 46 - Lake Marion Creek",
+    "address": "9500 Marigold Ave., Kissimmee, FL 34759",
+    "battalion": 5
+  }
+]
